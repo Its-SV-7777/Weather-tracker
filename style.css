@@ -1,0 +1,192 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #081943, #1c3678);
+    color: white;
+    min-height: 100vh;
+    padding: 30px 20px;
+}
+
+/* 2. Header */
+.header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.header i {
+    font-size: 45px;
+    color: #ffcc4d;
+}
+
+.header h1 {
+    font-size: 38px;
+}
+
+/* 3. Search box */
+.search-box {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    max-width: 650px;
+    margin: 0 auto 30px;
+}
+
+#city-input {
+    flex: 1;
+    padding: 15px;
+    border: 1px solid #667db5;
+    border-radius: 10px;
+    outline: none;
+    font-size: 16px;
+}
+
+#search-btn {
+    padding: 15px 25px;
+    border: none;
+    border-radius: 10px;
+    background-color: #2878f0;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* 4. Weather card */
+.weather-card {
+    max-width: 650px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 18px;
+    background-color: #243e75;
+    border: 1px solid #526da9;
+}
+
+/* 5. Main weather details */
+.main-detail {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #7185b5;
+}
+
+.icon i {
+    font-size: 100px;
+    color: #ffcc4d;
+}
+
+.info {
+    text-align: center;
+}
+
+#city-name {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+#temp {
+    font-size: 65px;
+    margin-bottom: 5px;
+}
+
+#condition {
+    font-size: 20px;
+    color: #c5d6f5;
+}
+
+/* 6. Additional weather information */
+.other-info {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    padding-top: 25px;
+}
+
+.humidity,
+.wind-speed {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.humidity i,
+.wind-speed i {
+    font-size: 30px;
+    color: #55b5ff;
+}
+
+.humidity p,
+.wind-speed p {
+    font-size: 15px;
+    color: #c5d6f5;
+}
+
+.humidity span,
+.wind-speed span {
+    display: block;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    margin-top: 5px;
+}
+
+/* 7. Footer */
+.footer {
+    text-align: center;
+    margin-top: 35px;
+    color: #c5d6f5;
+    font-size: 15px;
+}
+
+.footer i {
+    color: #ff5575;
+}
+
+/* 8. Mobile responsiveness */
+@media (max-width: 500px) {
+    .header h1 {
+        font-size: 28px;
+    }
+
+    .header i {
+        font-size: 32px;
+    }
+
+    .weather-card {
+        padding: 20px 12px;
+    }
+
+    .icon i {
+        font-size: 65px;
+    }
+
+    #temp {
+        font-size: 45px;
+    }
+
+    #city-name {
+        font-size: 22px;
+    }
+
+    .other-info {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .search-box {
+        gap: 6px;
+    }
+
+    #search-btn {
+        padding: 12px;
+    }
+}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+    <header class="header">
+        <i class="fa-solid fa-cloud-sun"></i>
+        <h1>Weather App</h1>
+    </header>
+    <div class="search-box"> 
+   <input type="text" id="city-input"
+placeholder="Enter city name...">
+        <button id="search-btn">Search</button>
+    </div>
+    <div class="weather-card">
+
+<div class="main-detail">
+<div class="icon">
+    <i id="weather-icon" class="fa-solid fa-cloud-sun"></i>
+</div>
+<div class="info">
+    <h2 id="city-name">City</h2>
+<h1 id="temp">T&deg;C</h1>
+    <p id="condition">___</p>
+</div>
+ </div>
+<div class="other-info">
+    <div class="humidity">
+    <i class="fa-solid fa-droplet"></i>
+    <p> Humidity <span id="humidity-value">__</span> </p>
+    </div>
+
+    <div class="wind-speed">
+     <i class="fa-solid fa-wind"></i>
+     <p>Wind Speed<span id="wind-value">__</span></p>
+    </div>
+</div>
+    </div>
+
+    <footer class="footer"> Made with <i class="fa-solid fa-heart"></i> by Shivam </footer>
+    <script src="script.js"></script>
+</body>
+</html>
